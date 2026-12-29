@@ -3,7 +3,7 @@
 Final-year B.Tech student in Electronics & Communication Engineering (Data Science) at SRMIST, graduating in 2027.
 I build machine learning systems that run in the real world, on ordinary hardware.
 
-- 📄 **IEEE published:** a comparison of deep learning models for MRI brain tumor detection (DenseNet121, 97% accuracy)
+- 📄 **IEEE published:** [Comparative Evaluation of Logistic Regression, VGG-16, MobileNetV2, and DenseNet121 for MRI-Based Brain Tumor Detection](https://doi.org/10.1109/RAEEUCCI67649.2026.11504538) (RAEEUCCI 2026, co-author; I built the DenseNet121 model, 97.5% accuracy)
 - 🔬 **Researching:** low- vs high-grade glioma classification with CORAL ordinal regression and Grad-CAM
 - 💼 **Interned at:** IDEMIA (AI engineering) and AICTE–IBM (ML research)
 - 🎯 **Looking for:** a 6-month AI / ML / data science internship starting January 2027
