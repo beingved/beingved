@@ -14,7 +14,7 @@ I build machine learning systems that run in the real world, on ordinary hardwar
 |---|---|---|
 | [FaceFind](https://github.com/beingved/facefind) | Face retrieval on a CPU: MTCNN detection, FaceNet embeddings and a clustered vector index | [Live demo](https://beingved.github.io/facefind/) |
 | [Storefront Analytics](https://github.com/beingved/ecommerce-sql-analytics) | 15 e-commerce business questions answered in SQL, with a dashboard and a read-only SQL playground | [Live dashboard](https://beingved.github.io/ecommerce-sql-analytics/) |
-| [Brain tumor grading (CORAL)](https://github.com/beingved/brain-tumor-grading-coral) | Glioma grading (LGG vs HGG) on BraTS 2020 MRI with ConvNeXt-V2 and a CORAL ordinal head; ~91% accuracy, 0.72 QWK | Research code |
+| [Brain tumor grading (CORAL)](https://github.com/beingved/brain-tumor-grading-coral) | Glioma grading (LGG vs HGG) on BraTS 2020 MRI with ConvNeXt-V2 and a CORAL ordinal head; 88.8% accuracy on unseen patients | Research code |
 | [SkillSync](https://github.com/beingved/skillsync) | Group accountability web app: squats counted on-device with MediaPipe Pose, live Firebase lobbies | Team MVP |
 
 ### Tools I use
